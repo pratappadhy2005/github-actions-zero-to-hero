@@ -14,7 +14,7 @@
 
 1. **Clone this repository (including submodules)**  
 ```bash
-git clone --recurse-submodules git@github.com:sidpalas/devops-directive-github-actions-course.git
+git clone --recurse-submodules git@github.com:pratappadhy2005/github-actions-zero-to-hero.git
 ```
 
 2. **Install DevBox** – DevBox bootstraps all required CLI tools (Go, Node.js, Python, `act`, `task`, `npc`, `civo`, `gh`, `jq`, `yq`, `kubectl`, `kluctl`, ...).  
